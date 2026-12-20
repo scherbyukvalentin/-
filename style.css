@@ -1,0 +1,103 @@
+.logo{
+    height: 10vh;
+}
+body{
+    background: linear-gradient(90deg ,#33ccff,#ff99cc);
+
+}
+.citelable{
+    margin: opx;
+    color: rgb(23, 92, 23);
+    
+}
+nav{
+    width: fit-content;
+    height: 10vh;
+    line-height: 50px;
+    
+}
+.container{
+    width: 100%;
+    height: 10vh;
+    background-color: rgba(0, 0, 0, 0.048);
+    border-radius: 10px;
+    display: flex;
+    line-height: 50px;
+    position: relative;
+}
+nav li {
+    
+    display: inline-block;
+    margin:  0px;
+    text-decoration: none;
+    list-style-type:none ;
+font-size: 20px;
+
+}
+nav ol{
+    margin: 0px;
+    padding: 0px;
+}
+li a{
+    
+    display: inline-block;
+    text-decoration: solid;
+    background-color: #ff99cc4e;
+    height: 10vh;
+   
+}
+li {
+    margin: 0px;
+}
+li a:hover{
+    background-color: #ff99cc;
+}
+
+
+#signin{
+    display: inline-block;
+    height: 10vh;
+    width: 120px;
+    background-color: blue;
+    border-radius: 20px;
+    text-align: center;
+    text-decoration: solid;
+    color: aliceblue;
+    position: absolute;
+    right: 10px;
+    line-height: 67px;
+}
+
+
+footer{
+    height: 100px;
+    width: 100%;
+    background-color: chocolate;
+    margin-left: auto;
+    margin-right: auto;
+     margin-top: 100px;
+}
+footer div{
+    width: fit-content;
+    height: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header{
+    
+    margin-bottom: 100px;
+
+}
+
+.post{
+  width: 80%;
+  height: fit-content;  
+  background-color: rgba(0, 0, 0, 0.163);
+  margin-left: 50px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.post img{
+height:100px ;
+}
